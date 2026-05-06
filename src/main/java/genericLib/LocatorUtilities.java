@@ -1,4 +1,4 @@
-package utilitiesLib;
+package genericLib;
 
 import java.io.FileInputStream;
 import java.util.LinkedHashMap;

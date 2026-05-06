@@ -1,4 +1,4 @@
-package utilitiesLib;
+package genericLib;
 
 import java.util.HashMap;
 import java.util.Map;

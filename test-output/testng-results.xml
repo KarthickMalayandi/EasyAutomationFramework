@@ -2,57 +2,90 @@
 <testng-results ignored="0" total="3" passed="3" failed="0" skipped="0">
   <reporter-output>
   </reporter-output>
-  <suite started-at="2026-04-26T22:50:35 IST" name="Default suite" finished-at="2026-04-26T22:51:16 IST" duration-ms="41097">
+  <suite started-at="2026-05-04T22:47:45 IST" name="Default suite" finished-at="2026-05-04T22:48:39 IST" duration-ms="53929">
     <groups>
     </groups>
-    <test started-at="2026-04-26T22:50:35 IST" name="Default test" finished-at="2026-04-26T22:51:16 IST" duration-ms="41097">
+    <test started-at="2026-05-04T22:47:45 IST" name="Default test" finished-at="2026-05-04T22:48:39 IST" duration-ms="53929">
       <class name="testScripts.Module1_LoginTest">
-        <test-method signature="verifyLoginWithInvalidData()[pri:0, instance:testScripts.Module1_LoginTest@3eb25e1a]" started-at="2026-04-26T22:50:35 IST" name="verifyLoginWithInvalidData" finished-at="2026-04-26T22:50:51 IST" duration-ms="15779" status="PASS">
+        <test-method is-config="true" signature="startTimer(java.lang.reflect.Method)[pri:0, instance:testScripts.Module1_LoginTest@77c2494c]" started-at="2026-05-04T22:47:45 IST" name="startTimer" finished-at="2026-05-04T22:47:45 IST" duration-ms="9" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[public void testScripts.Module1_LoginTest.verifyLoginWithInvalidData()]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- startTimer -->
+        <test-method signature="verifyLoginWithInvalidData()[pri:0, instance:testScripts.Module1_LoginTest@77c2494c]" started-at="2026-05-04T22:47:45 IST" name="verifyLoginWithInvalidData" finished-at="2026-05-04T22:48:18 IST" duration-ms="32645" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- verifyLoginWithInvalidData -->
-        <test-method is-config="true" signature="tearDown(org.testng.ITestResult)[pri:0, instance:testScripts.Module1_LoginTest@3eb25e1a]" started-at="2026-04-26T22:50:51 IST" name="tearDown" finished-at="2026-04-26T22:50:51 IST" duration-ms="12" status="PASS">
+        <test-method is-config="true" signature="tearDown(org.testng.ITestResult)[pri:0, instance:testScripts.Module1_LoginTest@77c2494c]" started-at="2026-05-04T22:48:18 IST" name="tearDown" finished-at="2026-05-04T22:48:18 IST" duration-ms="4" status="PASS">
           <params>
             <param index="0">
               <value>
-                <![CDATA[[TestResult name=verifyLoginWithInvalidData status=SUCCESS method=Module1_LoginTest.verifyLoginWithInvalidData()[pri:0, instance:testScripts.Module1_LoginTest@3eb25e1a] output={null}]]]>
+                <![CDATA[[TestResult name=verifyLoginWithInvalidData status=SUCCESS method=Module1_LoginTest.verifyLoginWithInvalidData()[pri:0, instance:testScripts.Module1_LoginTest@77c2494c] output={null}]]]>
               </value>
             </param>
           </params>
           <reporter-output>
           </reporter-output>
         </test-method> <!-- tearDown -->
-        <test-method signature="verifyLoginWithValidData()[pri:0, instance:testScripts.Module1_LoginTest@3eb25e1a]" started-at="2026-04-26T22:50:51 IST" name="verifyLoginWithValidData" finished-at="2026-04-26T22:51:04 IST" duration-ms="13047" status="PASS">
+        <test-method is-config="true" signature="startTimer(java.lang.reflect.Method)[pri:0, instance:testScripts.Module1_LoginTest@77c2494c]" started-at="2026-05-04T22:48:18 IST" name="startTimer" finished-at="2026-05-04T22:48:18 IST" duration-ms="1" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[public void testScripts.Module1_LoginTest.verifyLoginWithValidData()]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- startTimer -->
+        <test-method signature="verifyLoginWithValidData()[pri:0, instance:testScripts.Module1_LoginTest@77c2494c]" started-at="2026-05-04T22:48:18 IST" name="verifyLoginWithValidData" finished-at="2026-05-04T22:48:31 IST" duration-ms="13319" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- verifyLoginWithValidData -->
-        <test-method is-config="true" signature="tearDown(org.testng.ITestResult)[pri:0, instance:testScripts.Module1_LoginTest@3eb25e1a]" started-at="2026-04-26T22:51:04 IST" name="tearDown" finished-at="2026-04-26T22:51:04 IST" duration-ms="0" status="PASS">
+        <test-method is-config="true" signature="tearDown(org.testng.ITestResult)[pri:0, instance:testScripts.Module1_LoginTest@77c2494c]" started-at="2026-05-04T22:48:31 IST" name="tearDown" finished-at="2026-05-04T22:48:31 IST" duration-ms="1" status="PASS">
           <params>
             <param index="0">
               <value>
-                <![CDATA[[TestResult name=verifyLoginWithValidData status=SUCCESS method=Module1_LoginTest.verifyLoginWithValidData()[pri:0, instance:testScripts.Module1_LoginTest@3eb25e1a] output={null}]]]>
+                <![CDATA[[TestResult name=verifyLoginWithValidData status=SUCCESS method=Module1_LoginTest.verifyLoginWithValidData()[pri:0, instance:testScripts.Module1_LoginTest@77c2494c] output={null}]]]>
               </value>
             </param>
           </params>
           <reporter-output>
           </reporter-output>
         </test-method> <!-- tearDown -->
-        <test-method signature="verifyLoginWithoutData()[pri:0, instance:testScripts.Module1_LoginTest@3eb25e1a]" started-at="2026-04-26T22:51:04 IST" name="verifyLoginWithoutData" finished-at="2026-04-26T22:51:16 IST" duration-ms="12193" status="PASS">
+        <test-method is-config="true" signature="startTimer(java.lang.reflect.Method)[pri:0, instance:testScripts.Module1_LoginTest@77c2494c]" started-at="2026-05-04T22:48:31 IST" name="startTimer" finished-at="2026-05-04T22:48:31 IST" duration-ms="0" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[public void testScripts.Module1_LoginTest.verifyLoginWithoutData()]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- startTimer -->
+        <test-method signature="verifyLoginWithoutData()[pri:0, instance:testScripts.Module1_LoginTest@77c2494c]" started-at="2026-05-04T22:48:31 IST" name="verifyLoginWithoutData" finished-at="2026-05-04T22:48:39 IST" duration-ms="7876" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- verifyLoginWithoutData -->
-        <test-method is-config="true" signature="tearDown(org.testng.ITestResult)[pri:0, instance:testScripts.Module1_LoginTest@3eb25e1a]" started-at="2026-04-26T22:51:16 IST" name="tearDown" finished-at="2026-04-26T22:51:16 IST" duration-ms="1" status="PASS">
+        <test-method is-config="true" signature="tearDown(org.testng.ITestResult)[pri:0, instance:testScripts.Module1_LoginTest@77c2494c]" started-at="2026-05-04T22:48:39 IST" name="tearDown" finished-at="2026-05-04T22:48:39 IST" duration-ms="2" status="PASS">
           <params>
             <param index="0">
               <value>
-                <![CDATA[[TestResult name=verifyLoginWithoutData status=SUCCESS method=Module1_LoginTest.verifyLoginWithoutData()[pri:0, instance:testScripts.Module1_LoginTest@3eb25e1a] output={null}]]]>
+                <![CDATA[[TestResult name=verifyLoginWithoutData status=SUCCESS method=Module1_LoginTest.verifyLoginWithoutData()[pri:0, instance:testScripts.Module1_LoginTest@77c2494c] output={null}]]]>
               </value>
             </param>
           </params>
           <reporter-output>
           </reporter-output>
         </test-method> <!-- tearDown -->
-        <test-method is-config="true" signature="updateLocatorPriorities()[pri:0, instance:testScripts.Module1_LoginTest@3eb25e1a]" started-at="2026-04-26T22:51:16 IST" name="updateLocatorPriorities" finished-at="2026-04-26T22:51:16 IST" duration-ms="280" status="PASS">
+        <test-method is-config="true" signature="updateLocatorPriorities()[pri:0, instance:testScripts.Module1_LoginTest@77c2494c]" started-at="2026-05-04T22:48:39 IST" name="updateLocatorPriorities" finished-at="2026-05-04T22:48:40 IST" duration-ms="219" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- updateLocatorPriorities -->

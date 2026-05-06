@@ -2,15 +2,15 @@ package repo.Pages;
 
 import java.util.Map;
 
-import utilitiesLib.ConstantData;
-import utilitiesLib.LocatorUtilities;
+import genericLib.ConstantData;
+import genericLib.LocatorUtilities;
 
 public class DashboardPage {
 	
-	String xlFilePath=ConstantData.webElementExcelPath;
-	String sheetName="DashboardPage";
+	static String xlFilePath=ConstantData.webElementExcelPath;
+	static String sheetName="DashboardPage";
 
-	public Map<String, Object> dashboardHeading()
+	public static Map<String, Object> dashboardHeading()
 	{
 		return LocatorUtilities.getElementLocators(xlFilePath, sheetName, "Dashboard", "Heading");
 		

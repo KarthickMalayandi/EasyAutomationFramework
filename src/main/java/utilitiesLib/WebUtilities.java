@@ -20,6 +20,9 @@ import org.openqa.selenium.edge.EdgeDriver;
 import org.openqa.selenium.edge.EdgeOptions;
 import org.openqa.selenium.support.ui.WebDriverWait;
 
+import genericLib.ConstantData;
+import genericLib.LocatorUsageTracker;
+
 public class WebUtilities {
 
 	WebDriver driver;

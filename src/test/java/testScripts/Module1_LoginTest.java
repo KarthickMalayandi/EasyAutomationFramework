@@ -2,9 +2,11 @@ package testScripts;
 
 import org.testng.annotations.Test;
 
-import utilitiesLib.BaseTest;
+import genericLib.BaseTest;
+import repo.Pages.DashboardPage;
+import repo.Pages.LoginPage;
 
-public class Module1_LoginTest extends BaseTest {
+public class Module1_LoginTest extends BaseTest { 
 
 	@Test
 	public void verifyLoginWithValidData()
@@ -12,11 +14,11 @@ public class Module1_LoginTest extends BaseTest {
 		web.launchBrowser("Chrome");
 		web.maximizeBrowser();
 		web.navigateTo("https://opensource-demo.orangehrmlive.com/web/index.php/auth/login");
-		web.verifyDisplayOf(loginPage.loginHeading());
-		web.enterInto(loginPage.userNameTextBox(), "Admin");
-		web.enterInto(loginPage.passwordTextBox(), "admin123");
-		web.clickOn(loginPage.loginButton());
-		web.verifyDisplayOf(dashboradPage.dashboardHeading());
+		web.verifyDisplayOf(LoginPage.loginHeading());
+		web.enterInto(LoginPage.userNameTextBox(), "Admin");
+		web.enterInto(LoginPage.passwordTextBox(), "admin123");
+		web.clickOn(LoginPage.loginButton());
+		web.verifyDisplayOf(DashboardPage.dashboardHeading());
 		web.quitBrowser();
 		
 	}
@@ -27,11 +29,11 @@ public class Module1_LoginTest extends BaseTest {
 		web.launchBrowser("Chrome");
 		web.maximizeBrowser();
 		web.navigateTo("https://opensource-demo.orangehrmlive.com/web/index.php/auth/login");
-		web.verifyDisplayOf(loginPage.loginHeading());
-		web.enterInto(loginPage.userNameTextBox(), "Admin");
-		web.enterInto(loginPage.passwordTextBox(), "admin");
-		web.clickOn(loginPage.loginButton());
-		web.verifyDisplayOf(loginPage.invalidCredentialsText());
+		web.verifyDisplayOf(LoginPage.loginHeading());
+		web.enterInto(LoginPage.userNameTextBox(), "Admin");
+		web.enterInto(LoginPage.passwordTextBox(), "admin");
+		web.clickOn(LoginPage.loginButton());
+		web.verifyDisplayOf(LoginPage.invalidCredentialsText());
 		web.quitBrowser();
 		
 	}
@@ -42,10 +44,10 @@ public class Module1_LoginTest extends BaseTest {
 		web.launchBrowser("Chrome");
 		web.maximizeBrowser();
 		web.navigateTo("https://opensource-demo.orangehrmlive.com/web/index.php/auth/login");
-		web.verifyDisplayOf(loginPage.loginHeading());
-		web.clickOn(loginPage.loginButton());
-		web.verifyDisplayOf(loginPage.userNameRequiredText());
-		web.verifyDisplayOf(loginPage.passwordRequiredText());
+		web.verifyDisplayOf(LoginPage.loginHeading());
+		web.clickOn(LoginPage.loginButton());
+		web.verifyDisplayOf(LoginPage.userNameRequiredText());
+		web.verifyDisplayOf(LoginPage.passwordRequiredText());
 		web.quitBrowser();
 		
 	}
